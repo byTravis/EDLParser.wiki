@@ -3,10 +3,10 @@
 * Check to see if your title is missing from your sequence or EDL.
 
 **My title is cutting out early.**
-Check to see if your NB Title duration is long enough.
+* Check to see if your NB Title duration is long enough.
 
 **It's putting in the wrong title.**
-Check to see if your clip note in the Avid reflects the proper NB title file.
+* Check to see if your clip note in the Avid reflects the proper NB title file.
 
 **The title doesn't look right.**
 * Check to see if your clip note in the Avid reflects the proper NB Title file.
